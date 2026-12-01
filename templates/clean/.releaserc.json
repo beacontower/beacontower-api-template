@@ -46,7 +46,7 @@
     [
       "@semantic-release/github",
       {
-        "successComment": "🎉 This ${issue.pull_request ? 'PR is included' : 'issue has been resolved'} in version ${nextRelease.version}.\n\nThe release is available on:\n- [GitHub Releases](${releases.filter(r => r.url).find(r => /github\\.com/.test(r.url)).url})\n- [Container Registry](https://btcontainerregistry.azurecr.io)\n- [GitHub Packages](https://github.com/orgs/beacontower/packages)\n\n<details>\n<summary>Installation</summary>\n\n**Docker Container:**\n```bash\ndocker pull btcontainerregistry.azurecr.io/myapi:${nextRelease.version}\n```\n\n</details>",
+        "successComment": false,
         "failComment": false,
         "failTitle": false,
         "labels": false,
